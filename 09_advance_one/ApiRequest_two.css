@@ -1,0 +1,154 @@
+/* Google Fonts import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap');
+
+/* ─── Reset ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Card Container ─── */
+.id-card {
+  width: 340px;
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* ─── Header ─── */
+.id-card__header {
+  background: #1a1a2e;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.id-card__subtitle {
+  font-size: 11px;
+  color: #aaa;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.id-card__company {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-top: 2px;
+}
+
+.id-card__logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: #4f9cf9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ─── Body ─── */
+.id-card__body {
+  padding: 1.25rem;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.id-card__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f9cf9, #7c4dff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 500;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.id-card__name {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-bottom: 2px;
+}
+
+.id-card__role {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.id-card__badge {
+  display: inline-block;
+  background: #e8f3ff;
+  color: #185fa5;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* ─── Details Grid ─── */
+.id-card__details {
+  border-top: 1px solid #e2e8f0;
+  padding: 1rem 1.25rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.id-card__label {
+  font-size: 11px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.id-card__value {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-top: 4px;
+}
+
+/* ─── Footer ─── */
+.id-card__footer {
+  border-top: 1px solid #e2e8f0;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.id-card__dots {
+  display: flex;
+  gap: 4px;
+}
+
+.id-card__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4f9cf9;
+}
+
+.id-card__dot:nth-child(2) { opacity: 0.5; }
+.id-card__dot:nth-child(3) { opacity: 0.25; }
+
+.id-card__serial {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: #94a3b8;
+  letter-spacing: 0.12em;
+}

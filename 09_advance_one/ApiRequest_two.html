@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./ApiRequest_two.css">
+    
+    <title>Document</title>
+</head>
+<body style="background-color: #212121;">
+    <div class="id-card">
+        <div class="id-card__header">
+            <div>
+                <p class="id-card__subtitle">Developer</p>
+                <p class="id-card__company">github</p>
+            </div>
+            <div class="id-card__logo">SA</div>
+        </div>
+
+            <div class="id-card__body">
+                <div class="id-card__avatar"></div>
+                <div class="id-card__info">
+                    <p class="id-card__name"></p>
+                    <p class="id-card__role"></p>
+                    <span class="id-card__badge">Web Dev</span>
+                </div>
+            </div>
+
+            <div class="id-card__details">
+                <div class="id-card__field">
+                    <p class="id-card__label">ID No.</p>
+                    <p class="id-card__value">EMP-2024-0042</p>
+                </div>
+                <div class="id-card__field">
+                    <p class="id-card__label">Created on</p>
+                    <p class="id-card__value">Dec 2026</p>
+                </div>
+                <div class="id-card__field">
+                    <p class="id-card__label">Link</p>
+                    <p class="id-card__value">jane@acme.com</p>
+                </div>
+                <div class="id-card__field">
+                    <p class="id-card__label">Access Level</p>
+                    <p class="id-card__value">Level 3</p>
+                </div>
+        </div>
+    </div>
+</body>
+<script>
+    const requestUrl = 'https://api.github.com/users/sahil-ahmed-04'
+    const xhr = new XMLHttpRequest();
+    xhr.open('GET', requestUrl)
+    xhr.onreadystatechange = function(){
+        console.log(xhr.readyState);
+        if (xhr.readyState === 4) {
+            const data = JSON.parse(this.responseText)
+            const username = document.querySelector(".id-card__name");
+            username.innerHTML= data.name;
+            const role = document.querySelector(".id-card__role");
+            role.innerHTML=data.login
+            const profile = document.querySelector(".id-card__avatar");
+            console.log(profile);
+            const url=String(data.avatar_url)
+            console.log(url)
+            const profile1 = document.createElement("img")
+            profile1.src = url;
+            profile1.width = 72;
+            profile1.height = 72;
+            profile1.style.borderRadius = "50%" ;
+            profile.appendChild(profile1);
+            
+            const allValues = document.querySelectorAll(".id-card__value");
+            const firstValue = allValues[0];
+            firstValue.innerHTML=data.id;
+            const secondValue = allValues[1]
+            secondValue.innerHTML = data.created_at;
+            const thirdValue = allValues[2]
+            thirdValue.innerHTML = data.html_url;
+            
+        }
+    }
+    xhr.send();
+</script>
+</html>
