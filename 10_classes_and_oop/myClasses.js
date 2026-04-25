@@ -16,10 +16,10 @@ class User {
 
 }
 
-const chai = new User("chai", "chai@gmail.com", "123")
+const sahil = new User("sahil", "sahil@gmail.com", "123")
 
-console.log(chai.encryptPassword());
-console.log(chai.changeUsername());
+console.log(sahil.encryptPassword());
+console.log(sahil.changeUsername());
 
 // behind the scene
 

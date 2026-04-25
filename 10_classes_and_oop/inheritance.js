@@ -20,11 +20,11 @@ class Teacher extends User{
     }
 }
 
-const chai = new Teacher("chai", "chai@teacher.com", "123")
+const sahil = new Teacher("sahil", "sahil@teacher.com", "123")
 
-chai.logMe()
-const masalaChai = new User("masalaChai")
+sahil.logMe()
+const rashmit = new User("rashmit")
 
-masalaChai.logMe()
+rashmit.logMe()
 
-console.log(chai instanceof User);
+console.log(sahil instanceof User);

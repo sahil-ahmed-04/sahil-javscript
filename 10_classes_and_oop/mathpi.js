@@ -6,27 +6,27 @@ const descripter = Object.getOwnPropertyDescriptor(Math, "PI")
 // Math.PI = 5
 // console.log(Math.PI);
 
-const chai = {
-    name: 'ginger chai',
+const sahil = {
+    name: 'sahil',
     price: 250,
     isAvailable: true,
 
     orderChai: function(){
-        console.log("chai nhi bni");
+        console.log("sahil logged");
     }
 }
 
-console.log(Object.getOwnPropertyDescriptor(chai, "name"));
+console.log(Object.getOwnPropertyDescriptor(sahil, "name"));
 
-Object.defineProperty(chai, 'name', {
+Object.defineProperty(sahil, 'name', {
     //writable: false,
     enumerable: true,
     
 })
 
-console.log(Object.getOwnPropertyDescriptor(chai, "name"));
+console.log(Object.getOwnPropertyDescriptor(sahil, "name"));
 
-for (let [key, value] of Object.entries(chai)) {
+for (let [key, value] of Object.entries(sahil)) {
     if (typeof value !== 'function') {
         
         console.log(`${key} : ${value}`);
